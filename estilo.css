@@ -629,13 +629,18 @@ h3 { font-weight: 600; }
 
 /* ── Celular: a foto vai para o alto da seção e o texto fica no fundo creme ─ */
 @media (max-width: 860px) {
-  #sobre, #reservar { padding-top: 0; }
-  #sobre .arte, #reservar .arte {
+  #sobre, #reservar, #estrutura, #contato { padding-top: 0; }
+  #sobre .arte, #reservar .arte, #estrutura .arte, #contato .arte {
     position: relative; inset: auto; z-index: 0;
     width: calc(100% + 2 * var(--gutter)); height: 300px; max-width: none;
     margin: 0 calc(-1 * var(--gutter)) -16px; opacity: 1; transform: none !important;
     -webkit-mask-image: linear-gradient(to bottom, transparent 0, #000 14%, #000 62%, transparent 100%);
             mask-image: linear-gradient(to bottom, transparent 0, #000 14%, #000 62%, transparent 100%);
   }
-  #sobre .painel, #reservar .painel { position: relative; z-index: 1; }
+  #sobre .painel, #reservar .painel, #estrutura .painel, #contato .painel { position: relative; z-index: 1; }
+  #estrutura .painel, #contato .painel { text-shadow: none; }
+  #estrutura .arte, #contato .arte { margin-bottom: -44px; }
 }
+
+/* ── Abertura: sem a mancha escura atrás das frases (celular e computador) ── */
+.momento .painel::before { content: none; }
