@@ -1,0 +1,458 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Chalé da Lagoa · Lagoa Formosa, Planaltina de Goiás</title>
+  <meta name="description" content="Chalé à beira da Lagoa Formosa, em Planaltina de Goiás: suíte com banheira de hidromassagem e vista para a lagoa, prainha com espreguiçadeiras e reserva direto pelo WhatsApp.">
+  <meta property="og:title" content="Chalé da Lagoa">
+  <meta property="og:description" content="Seu lugar de refúgio e descanso, à beira da Lagoa Formosa, em Planaltina de Goiás.">
+  <meta property="og:image" content="assets/frames/desktop/f_0001.webp">
+  <meta name="theme-color" content="#f3efe2">
+  <link rel="icon" href="assets/logo.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;0,700;1,400&family=Figtree:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="preload" as="image" href="assets/frames/desktop/f_0001.webp">
+  <link rel="stylesheet" href="estilo.css">
+</head>
+<body>
+
+<header class="topo">
+  <a href="#inicio" class="marca" aria-label="Chalé da Lagoa">
+    <img src="assets/logo.png" alt="" class="marca-logo">
+    <span class="marca-texto">Chalé da Lagoa</span>
+  </a>
+  <nav class="menu" aria-label="Seções">
+    <a href="#sobre">O chalé</a>
+    <a href="#fotos">Acomodação</a>
+    <a href="#localizacao">Localização</a>
+    <a href="#duvidas">Dúvidas</a>
+    <a href="#contato" class="menu-cta">Consultar datas</a>
+  </nav>
+</header>
+
+<main>
+
+  <!-- ABERTURA: o voo sobre a Lagoa Formosa toca com a rolagem -->
+  <section id="inicio" class="cine" style="--altura: 420vh">
+    <div class="cine-palco">
+      <canvas class="cine-canvas" aria-hidden="true"></canvas>
+      <div class="cine-vinheta"></div>
+
+      <div class="momento" data-de="0" data-ate="0.3">
+        <div class="painel painel--vidro">
+          <h1 class="titulo-abertura">Seu lugar de refúgio e descanso.</h1>
+          <p class="apoio">Chalé à beira da Lagoa Formosa, em Planaltina de Goiás.</p>
+        </div>
+      </div>
+      <div class="momento momento--direita" data-de="0.36" data-ate="0.66">
+        <div class="painel painel--vidro">
+          <p class="destaque">A maior lagoa natural de Goiás, vista da janela do quarto.</p>
+        </div>
+      </div>
+      <div class="momento momento--centro" data-de="0.72" data-ate="1">
+        <div class="painel painel--vidro">
+          <p class="destaque">Escolha a data. A lagoa espera você.</p>
+          <a href="#contato" class="botao botao--claro">Consultar datas</a>
+        </div>
+      </div>
+
+      <div class="cine-dica" aria-hidden="true"><span></span>role</div>
+    </div>
+  </section>
+
+  <!-- 01 · O CHALÉ -->
+  <section id="sobre" class="secao">
+    <img class="arte arte--direita" src="assets/img/sobre.webp" alt="" loading="lazy">
+    <div class="secao-grade">
+      <div class="painel revelar essencia">
+        <span class="sobrelinha"><svg aria-hidden="true"><use href="#i-folha"/></svg>Nossa essência</span>
+        <h2>Seu refúgio de tranquilidade <em>a 30 minutos de Formosa-GO</em></h2>
+        <p>O <strong>Chalé da Lagoa</strong> nasceu para quem precisa parar um pouco. Fica às margens da Lagoa Formosa, em Planaltina de Goiás, longe do barulho da cidade e perto do que faz bem: água, sol, vento e silêncio.</p>
+        <p>A suíte tem janelões voltados para o gramado e para a lagoa, banheira de hidromassagem e cozinha para preparar as refeições sem pressa. Lá fora, o caminho de pedra leva até a prainha, onde as palmeiras fazem sombra nas espreguiçadeiras.</p>
+        <blockquote>“Queremos que você chegue cansado da rotina e vá embora com vontade de voltar.”</blockquote>
+      </div>
+    </div>
+  </section>
+
+  <!-- 02 · ESTRUTURA -->
+  <section id="estrutura" class="secao secao--larga">
+    <img class="arte arte--fundo" src="assets/img/servicos.webp" alt="" loading="lazy">
+    <div class="painel painel--cabecalho revelar">
+      <span class="rotulo">02</span>
+      <h2>O que você encontra no chalé</h2>
+    </div>
+    <div class="cartoes">
+      <article class="painel cartao revelar">
+        <h3>Hidromassagem com vista</h3>
+        <p>A banheira fica junto aos janelões, de frente para o gramado e a lagoa.</p>
+      </article>
+      <article class="painel cartao revelar">
+        <h3>Prainha na beira d'água</h3>
+        <p>Areia, palmeiras e espreguiçadeiras de frente para a lagoa, cercadas por bambu.</p>
+      </article>
+      <article class="painel cartao revelar">
+        <h3>Cozinha equipada</h3>
+        <p>Cooktop, pia, frigobar e armários para preparar as refeições sem sair do chalé.</p>
+      </article>
+      <article class="painel cartao revelar">
+        <h3>Quarto climatizado</h3>
+        <p>Cama de casal com cabeceira iluminada e ar-condicionado para as noites quentes do cerrado.</p>
+      </article>
+    </div>
+  </section>
+
+  <!-- 03 · CONHEÇA O CHALÉ (carrossel no estilo "acomodações") -->
+  <section id="fotos" class="acomo">
+    <svg width="0" height="0" style="position:absolute" aria-hidden="true">
+      <defs>
+        <symbol id="i-cama" viewBox="0 0 24 24"><path d="M3 18v-8m0 4h18m0 4v-6a3 3 0 0 0-3-3h-7v6M7 12.5a1.5 1.5 0 1 0 0-.01" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+        <symbol id="i-ar" viewBox="0 0 24 24"><path d="M12 3v18M4.2 7.5l15.6 9M4.2 16.5l15.6-9M9.5 4.5 12 6l2.5-1.5M9.5 19.5 12 18l2.5 1.5" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+        <symbol id="i-tv" viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="12" rx="1.5" fill="none" stroke="currentColor" stroke-width="1.6"/><path d="M8 20h8" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></symbol>
+        <symbol id="i-banheira" viewBox="0 0 24 24"><path d="M3 12h18v2a5 5 0 0 1-5 5H8a5 5 0 0 1-5-5v-2Zm3 0V6a2 2 0 0 1 3.5-1.3M7 19l-1 2m12-2 1 2" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+        <symbol id="i-vista" viewBox="0 0 24 24"><path d="M3 16c2-1.5 4-1.5 6 0s4 1.5 6 0 4-1.5 6 0M3 20c2-1.5 4-1.5 6 0s4 1.5 6 0 4-1.5 6 0M12 4l5 5v3H7V9l5-5Z" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+        <symbol id="i-talheres" viewBox="0 0 24 24"><path d="M7 3v8m-3-8v5a3 3 0 0 0 6 0V3M7 11v10m10-18c-2 1-3 4-3 7h3v11" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+        <symbol id="i-frigobar" viewBox="0 0 24 24"><rect x="6" y="3" width="12" height="18" rx="1.5" fill="none" stroke="currentColor" stroke-width="1.6"/><path d="M6 9h12M9 6v1m0 5v2" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></symbol>
+        <symbol id="i-sol" viewBox="0 0 24 24"><circle cx="12" cy="12" r="4" fill="none" stroke="currentColor" stroke-width="1.6"/><path d="M12 2v2m0 16v2M2 12h2m16 0h2M4.9 4.9l1.4 1.4m11.4 11.4 1.4 1.4M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></symbol>
+        <symbol id="i-espreguicadeira" viewBox="0 0 24 24"><path d="M4 14h11l5-6M6 14l-2 5m11-5 2 5M8 14l3-4" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+        <symbol id="i-folha" viewBox="0 0 24 24"><path d="M5 19c0-8 5-13 14-14-1 9-6 14-14 14Zm0 0 7-7" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+        <symbol id="i-pino" viewBox="0 0 24 24"><path d="M12 21s-7-6.2-7-11.5A7 7 0 0 1 19 9.5C19 14.8 12 21 12 21Z" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/><circle cx="12" cy="9.5" r="2.5" fill="none" stroke="currentColor" stroke-width="1.6"/></symbol>
+        <symbol id="i-coracao" viewBox="0 0 24 24"><path d="M12 20s-7.5-4.6-9-9.3C2 7.4 4.2 4.5 7.3 4.5c2 0 3.5 1.1 4.7 2.8 1.2-1.7 2.7-2.8 4.7-2.8 3.1 0 5.3 2.9 4.3 6.2-1.5 4.7-9 9.3-9 9.3Z" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/></symbol>
+        <symbol id="i-whats" viewBox="0 0 24 24"><path d="M4 20l1.2-3.6A8 8 0 1 1 8 19.2L4 20Z" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/><path d="M9 8.5c0 3.5 3 6.5 6.5 6.5l1-1.6-2-1-1 .8c-1-.4-2.4-1.8-2.8-2.8l.8-1-1-2L9 8.5Z" fill="currentColor"/></symbol>
+        <symbol id="i-insta" viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="18" rx="5" fill="none" stroke="currentColor" stroke-width="1.6"/><circle cx="12" cy="12" r="4" fill="none" stroke="currentColor" stroke-width="1.6"/><circle cx="17.3" cy="6.7" r="1.1" fill="currentColor"/></symbol>
+      </defs>
+    </svg>
+
+    <div class="acomo-topo revelar">
+      <h2><span class="rotulo">03</span>Conheça o <em>Chalé</em></h2>
+      <ul class="acomo-lista">
+        <li><svg aria-hidden="true"><use href="#i-ar"/></svg>Ar-condicionado</li>
+        <li><svg aria-hidden="true"><use href="#i-banheira"/></svg>Hidromassagem</li>
+        <li><svg aria-hidden="true"><use href="#i-talheres"/></svg>Cozinha</li>
+        <li><svg aria-hidden="true"><use href="#i-frigobar"/></svg>Frigobar</li>
+        <li><svg aria-hidden="true"><use href="#i-tv"/></svg>TV</li>
+        <li><svg aria-hidden="true"><use href="#i-espreguicadeira"/></svg>Prainha</li>
+      </ul>
+    </div>
+
+    <div class="acomo-palco">
+      <div class="acomo-faixa" aria-hidden="true"></div>
+      <div class="acomo-trilho" tabindex="0" aria-label="Ambientes do chalé">
+        <article class="acomo-card">
+          <div class="acomo-fotos"><img src="assets/img/acomodacao/quarto-1.webp" alt="Cama de casal com cabeceira iluminada" loading="lazy" class="ativa"><img src="assets/img/acomodacao/quarto-2.webp" alt="Visão geral do quarto com cama e cozinha" loading="lazy"></div>
+          <div class="acomo-info">
+            <h3>Quarto</h3>
+            <div class="acomo-icones"><svg aria-hidden="true"><use href="#i-cama"/></svg><svg aria-hidden="true"><use href="#i-ar"/></svg><svg aria-hidden="true"><use href="#i-tv"/></svg></div>
+            <p>Cama de casal com cabeceira iluminada, ar-condicionado e TV, num quarto amplo e claro.</p>
+          </div>
+        </article>
+        <article class="acomo-card">
+          <div class="acomo-fotos"><img src="assets/img/acomodacao/hidro-1.webp" alt="Banheira de hidromassagem junto às janelas" loading="lazy" class="ativa"><img src="assets/img/acomodacao/hidro-2.webp" alt="Suíte com banheira, mesa e porta de vidro para o jardim" loading="lazy"><img src="assets/img/acomodacao/hidro-3.webp" alt="Banheira com vista para o gramado" loading="lazy"></div>
+          <div class="acomo-info">
+            <h3>Hidromassagem</h3>
+            <div class="acomo-icones"><svg aria-hidden="true"><use href="#i-banheira"/></svg><svg aria-hidden="true"><use href="#i-vista"/></svg></div>
+            <p>A banheira fica junto aos janelões, de frente para o gramado e para a lagoa.</p>
+          </div>
+        </article>
+        <article class="acomo-card">
+          <div class="acomo-fotos"><img src="assets/img/acomodacao/cozinha-1.webp" alt="Cozinha com cooktop, pia e frigobar" loading="lazy" class="ativa"><img src="assets/img/acomodacao/cozinha-2.webp" alt="Mesa para dois junto à janela" loading="lazy"></div>
+          <div class="acomo-info">
+            <h3>Cozinha e mesa</h3>
+            <div class="acomo-icones"><svg aria-hidden="true"><use href="#i-talheres"/></svg><svg aria-hidden="true"><use href="#i-frigobar"/></svg></div>
+            <p>Cooktop, pia, frigobar e armários, e uma mesa para dois ao lado da janela.</p>
+          </div>
+        </article>
+        <article class="acomo-card">
+          <div class="acomo-fotos"><img src="assets/img/acomodacao/prainha-1.webp" alt="Espreguiçadeiras na areia de frente para a lagoa" loading="lazy" class="ativa"><img src="assets/img/acomodacao/prainha-2.webp" alt="Palmeira e espreguiçadeiras na prainha" loading="lazy"></div>
+          <div class="acomo-info">
+            <h3>Prainha</h3>
+            <div class="acomo-icones"><svg aria-hidden="true"><use href="#i-sol"/></svg><svg aria-hidden="true"><use href="#i-espreguicadeira"/></svg></div>
+            <p>Areia, palmeiras e espreguiçadeiras na beira da Lagoa Formosa.</p>
+          </div>
+        </article>
+        <article class="acomo-card">
+          <div class="acomo-fotos"><img src="assets/img/acomodacao/jardim-1.webp" alt="Caminho de pedra pelo gramado até a lagoa" loading="lazy" class="ativa"><img src="assets/img/acomodacao/jardim-2.webp" alt="Gramado com palmeira e cerca de bambu" loading="lazy"><img src="assets/img/acomodacao/jardim-3.webp" alt="Gramado com vista para a lagoa" loading="lazy"></div>
+          <div class="acomo-info">
+            <h3>Jardim</h3>
+            <div class="acomo-icones"><svg aria-hidden="true"><use href="#i-folha"/></svg><svg aria-hidden="true"><use href="#i-vista"/></svg></div>
+            <p>Gramado cercado por bambu, com caminho de pedra que leva até a beira d'água.</p>
+          </div>
+        </article>
+        <article class="acomo-card">
+          <div class="acomo-fotos"><img src="assets/img/acomodacao/vista-1.webp" alt="Vista panorâmica da Lagoa Formosa" loading="lazy" class="ativa"><img src="assets/img/acomodacao/vista-2.webp" alt="Palmeira na prainha com a lagoa ao fundo" loading="lazy"></div>
+          <div class="acomo-info">
+            <h3>Vista da lagoa</h3>
+            <div class="acomo-icones"><svg aria-hidden="true"><use href="#i-vista"/></svg><svg aria-hidden="true"><use href="#i-sol"/></svg></div>
+            <p>A maior lagoa natural de Goiás, ali na frente, do amanhecer ao pôr do sol.</p>
+          </div>
+        </article>
+      </div>
+      <div class="acomo-setas">
+        <button type="button" class="acomo-seta" data-dir="-1" aria-label="Anterior"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M15 5l-7 7 7 7" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
+        <button type="button" class="acomo-seta" data-dir="1" aria-label="Próximo"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 5l7 7-7 7" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
+      </div>
+    </div>
+  </section>
+
+  <!-- 04 · COMO RESERVAR -->
+  <section id="reservar" class="secao">
+    <img class="arte arte--esquerda" src="assets/img/processo.webp" alt="" loading="lazy">
+    <div class="secao-grade secao-grade--direita">
+      <div class="painel revelar">
+        <span class="rotulo">04</span>
+        <h2>Reservar é uma conversa</h2>
+        <ol class="passos">
+          <li><strong>Chame no WhatsApp</strong><span>Diga as datas que você quer e quantas pessoas vêm.</span></li>
+          <li><strong>Combine os detalhes</strong><span>Valor, horário de chegada e saída e o que mais precisar, direto com a gente.</span></li>
+          <li><strong>Chegue e descanse</strong><span>O resto é aproveitar a lagoa.</span></li>
+        </ol>
+      </div>
+    </div>
+  </section>
+
+  <!-- 05 · CONTATO -->
+  <section id="contato" class="secao secao--contato">
+    <img class="arte arte--fundo arte--suave" src="assets/img/contato.webp" alt="" loading="lazy">
+    <div class="painel painel--form revelar">
+      <span class="rotulo">05</span>
+      <h2>Consulte as datas disponíveis</h2>
+      <p>Preencha e fale com a gente. Respondemos pelo WhatsApp ou pelo e-mail que você deixar.</p>
+      <form class="form" novalidate>
+        <div class="campo">
+          <label for="f-nome">Nome</label>
+          <input id="f-nome" name="nome" autocomplete="name" required>
+        </div>
+        <div class="campo">
+          <label for="f-email">E-mail</label>
+          <input id="f-email" name="email" type="email" autocomplete="email" required>
+        </div>
+        <div class="campo">
+          <label for="f-tel">WhatsApp</label>
+          <input id="f-tel" name="telefone" type="tel" autocomplete="tel" inputmode="tel" required>
+        </div>
+        <div class="campo">
+          <label for="f-datas">Datas desejadas</label>
+          <input id="f-datas" name="datas" placeholder="ex.: 12 a 14 de março">
+        </div>
+        <div class="campo campo--inteiro">
+          <label for="f-msg">Mensagem</label>
+          <textarea id="f-msg" name="mensagem" rows="4" placeholder="Quantas pessoas, ocasião especial, dúvidas…"></textarea>
+        </div>
+        <input type="text" name="_honey" class="pote" tabindex="-1" autocomplete="off" aria-hidden="true">
+        <button type="submit" class="botao campo--inteiro">Enviar</button>
+        <p class="form-status campo--inteiro" role="status" aria-live="polite"></p>
+      </form>
+    </div>
+  </section>
+
+  <!-- LOCALIZAÇÃO -->
+  <section id="localizacao" class="local">
+    <div class="local-grade">
+      <div class="local-mapa revelar">
+        <iframe title="Mapa: Lagoa Formosa, Planaltina - GO" src="https://maps.google.com/maps?q=Lagoa%20Formosa%2C%20Planaltina%20-%20GO&z=12&output=embed" loading="lazy" referrerpolicy="no-referrer-when-downgrade" allowfullscreen></iframe>
+      </div>
+      <div class="local-texto revelar">
+        <span class="sobrelinha"><svg aria-hidden="true"><use href="#i-pino"/></svg>Localização</span>
+        <h2>Localização <em>privilegiada</em></h2>
+        <div class="local-distancias">
+          <div><strong>78 km</strong><span>de Brasília</span></div>
+          <div><strong>36 km</strong><span>de Formosa-GO</span></div>
+        </div>
+        <p>O Chalé da Lagoa fica às margens da Lagoa Formosa, em Planaltina de Goiás. Perto o bastante para sair de Brasília numa sexta à tarde e chegar a tempo do pôr do sol; longe o suficiente para deixar o trânsito, o barulho e a pressa para trás.</p>
+        <p>O caminho é tranquilo e, na chegada, a paisagem muda: cerrado, céu aberto e a maior lagoa natural de Goiás logo à frente do chalé.</p>
+        <a class="botao" href="https://www.google.com/maps/search/?api=1&query=Lagoa%20Formosa%2C%20Planaltina%20-%20GO" target="_blank" rel="noopener">Ver no mapa</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- DEPOIMENTOS -->
+  <section id="depoimentos" class="depo">
+    <div class="depo-topo revelar">
+      <div>
+        <span class="sobrelinha"><svg aria-hidden="true"><use href="#i-coracao"/></svg>Depoimentos</span>
+        <h2>Quem viu, <em>se apaixonou</em></h2>
+      </div>
+      <a class="depo-selo" href="https://www.instagram.com/chaledalagoa.planaltinago/" target="_blank" rel="noopener">
+        <svg aria-hidden="true"><use href="#i-insta"/></svg>
+        <span><strong>@chaledalagoa.planaltinago</strong><small>Comentários reais do nosso Instagram</small></span>
+      </a>
+    </div>
+    <div class="depo-marquee">
+      <div class="depo-trilho">
+        <figure class="depo-card">
+          <svg class="depo-aspas" viewBox="0 0 32 24" aria-hidden="true"><path d="M0 24V14C0 6 4 1 12 0l1 3c-4 1-6 4-6 8h5v13H0Zm19 0V14c0-8 4-13 12-14l1 3c-4 1-6 4-6 8h5v13H19Z" fill="currentColor"/></svg>
+          <blockquote>Perfeição, esse lugar tem uma energia incrível 😍</blockquote>
+          <figcaption><span class="depo-avatar" aria-hidden="true">R</span><span><strong>@regina_saousa</strong><small>Comentário no Instagram</small></span></figcaption>
+        </figure>
+        <figure class="depo-card">
+          <svg class="depo-aspas" viewBox="0 0 32 24" aria-hidden="true"><path d="M0 24V14C0 6 4 1 12 0l1 3c-4 1-6 4-6 8h5v13H0Zm19 0V14c0-8 4-13 12-14l1 3c-4 1-6 4-6 8h5v13H19Z" fill="currentColor"/></svg>
+          <blockquote>Que delícia de lugar para descansar! 💚</blockquote>
+          <figcaption><span class="depo-avatar" aria-hidden="true">P</span><span><strong>@priscillamelo0</strong><small>Comentário no Instagram</small></span></figcaption>
+        </figure>
+        <figure class="depo-card">
+          <svg class="depo-aspas" viewBox="0 0 32 24" aria-hidden="true"><path d="M0 24V14C0 6 4 1 12 0l1 3c-4 1-6 4-6 8h5v13H0Zm19 0V14c0-8 4-13 12-14l1 3c-4 1-6 4-6 8h5v13H19Z" fill="currentColor"/></svg>
+          <blockquote>Muito top! Esse lugar é incrível ❤️</blockquote>
+          <figcaption><span class="depo-avatar" aria-hidden="true">J</span><span><strong>@juliorodriguescosta83</strong><small>Comentário no Instagram</small></span></figcaption>
+        </figure>
+        <figure class="depo-card">
+          <svg class="depo-aspas" viewBox="0 0 32 24" aria-hidden="true"><path d="M0 24V14C0 6 4 1 12 0l1 3c-4 1-6 4-6 8h5v13H0Zm19 0V14c0-8 4-13 12-14l1 3c-4 1-6 4-6 8h5v13H19Z" fill="currentColor"/></svg>
+          <blockquote>👏👏👏👏 perfeito para um descanso</blockquote>
+          <figcaption><span class="depo-avatar" aria-hidden="true">M</span><span><strong>@marcusferreiras</strong><small>Comentário no Instagram</small></span></figcaption>
+        </figure>
+        <figure class="depo-card">
+          <svg class="depo-aspas" viewBox="0 0 32 24" aria-hidden="true"><path d="M0 24V14C0 6 4 1 12 0l1 3c-4 1-6 4-6 8h5v13H0Zm19 0V14c0-8 4-13 12-14l1 3c-4 1-6 4-6 8h5v13H19Z" fill="currentColor"/></svg>
+          <blockquote>Que sonho!</blockquote>
+          <figcaption><span class="depo-avatar" aria-hidden="true">A</span><span><strong>@alinemiura_</strong><small>Comentário no Instagram</small></span></figcaption>
+        </figure>
+        <figure class="depo-card">
+          <svg class="depo-aspas" viewBox="0 0 32 24" aria-hidden="true"><path d="M0 24V14C0 6 4 1 12 0l1 3c-4 1-6 4-6 8h5v13H0Zm19 0V14c0-8 4-13 12-14l1 3c-4 1-6 4-6 8h5v13H19Z" fill="currentColor"/></svg>
+          <blockquote>Paraíso 🙌❤️</blockquote>
+          <figcaption><span class="depo-avatar" aria-hidden="true">C</span><span><strong>@camillamarra2013</strong><small>Comentário no Instagram</small></span></figcaption>
+        </figure>
+        <figure class="depo-card" aria-hidden="true">
+          <svg class="depo-aspas" viewBox="0 0 32 24" aria-hidden="true"><path d="M0 24V14C0 6 4 1 12 0l1 3c-4 1-6 4-6 8h5v13H0Zm19 0V14c0-8 4-13 12-14l1 3c-4 1-6 4-6 8h5v13H19Z" fill="currentColor"/></svg>
+          <blockquote>Perfeição, esse lugar tem uma energia incrível 😍</blockquote>
+          <figcaption><span class="depo-avatar" aria-hidden="true">R</span><span><strong>@regina_saousa</strong><small>Comentário no Instagram</small></span></figcaption>
+        </figure>
+        <figure class="depo-card" aria-hidden="true">
+          <svg class="depo-aspas" viewBox="0 0 32 24" aria-hidden="true"><path d="M0 24V14C0 6 4 1 12 0l1 3c-4 1-6 4-6 8h5v13H0Zm19 0V14c0-8 4-13 12-14l1 3c-4 1-6 4-6 8h5v13H19Z" fill="currentColor"/></svg>
+          <blockquote>Que delícia de lugar para descansar! 💚</blockquote>
+          <figcaption><span class="depo-avatar" aria-hidden="true">P</span><span><strong>@priscillamelo0</strong><small>Comentário no Instagram</small></span></figcaption>
+        </figure>
+        <figure class="depo-card" aria-hidden="true">
+          <svg class="depo-aspas" viewBox="0 0 32 24" aria-hidden="true"><path d="M0 24V14C0 6 4 1 12 0l1 3c-4 1-6 4-6 8h5v13H0Zm19 0V14c0-8 4-13 12-14l1 3c-4 1-6 4-6 8h5v13H19Z" fill="currentColor"/></svg>
+          <blockquote>Muito top! Esse lugar é incrível ❤️</blockquote>
+          <figcaption><span class="depo-avatar" aria-hidden="true">J</span><span><strong>@juliorodriguescosta83</strong><small>Comentário no Instagram</small></span></figcaption>
+        </figure>
+        <figure class="depo-card" aria-hidden="true">
+          <svg class="depo-aspas" viewBox="0 0 32 24" aria-hidden="true"><path d="M0 24V14C0 6 4 1 12 0l1 3c-4 1-6 4-6 8h5v13H0Zm19 0V14c0-8 4-13 12-14l1 3c-4 1-6 4-6 8h5v13H19Z" fill="currentColor"/></svg>
+          <blockquote>👏👏👏👏 perfeito para um descanso</blockquote>
+          <figcaption><span class="depo-avatar" aria-hidden="true">M</span><span><strong>@marcusferreiras</strong><small>Comentário no Instagram</small></span></figcaption>
+        </figure>
+        <figure class="depo-card" aria-hidden="true">
+          <svg class="depo-aspas" viewBox="0 0 32 24" aria-hidden="true"><path d="M0 24V14C0 6 4 1 12 0l1 3c-4 1-6 4-6 8h5v13H0Zm19 0V14c0-8 4-13 12-14l1 3c-4 1-6 4-6 8h5v13H19Z" fill="currentColor"/></svg>
+          <blockquote>Que sonho!</blockquote>
+          <figcaption><span class="depo-avatar" aria-hidden="true">A</span><span><strong>@alinemiura_</strong><small>Comentário no Instagram</small></span></figcaption>
+        </figure>
+        <figure class="depo-card" aria-hidden="true">
+          <svg class="depo-aspas" viewBox="0 0 32 24" aria-hidden="true"><path d="M0 24V14C0 6 4 1 12 0l1 3c-4 1-6 4-6 8h5v13H0Zm19 0V14c0-8 4-13 12-14l1 3c-4 1-6 4-6 8h5v13H19Z" fill="currentColor"/></svg>
+          <blockquote>Paraíso 🙌❤️</blockquote>
+          <figcaption><span class="depo-avatar" aria-hidden="true">C</span><span><strong>@camillamarra2013</strong><small>Comentário no Instagram</small></span></figcaption>
+        </figure>
+      </div>
+    </div>
+  </section>
+
+  <!-- DÚVIDAS FREQUENTES -->
+  <section id="duvidas" class="faq">
+    <h2 class="faq-titulo revelar">Dúvidas <em>frequentes</em></h2>
+    <div class="faq-grade revelar">
+      <div>
+          <details class="faq-item">
+            <summary>Onde fica o Chalé da Lagoa?<span class="faq-mais" aria-hidden="true"></span></summary>
+            <p>Às margens da Lagoa Formosa, em Planaltina de Goiás, a 36 km de Formosa-GO e a 78 km de Brasília. A localização exata é enviada pelo WhatsApp junto com a confirmação da reserva.</p>
+          </details>
+          <details class="faq-item">
+            <summary>Como faço para reservar?<span class="faq-mais" aria-hidden="true"></span></summary>
+            <p>Chame no WhatsApp (61) 99623-5993 ou preencha o formulário de contato. Combinamos datas, valores e detalhes direto com você, sem intermediários.</p>
+          </details>
+          <details class="faq-item">
+            <summary>Qual é o horário de check-in e check-out?<span class="faq-mais" aria-hidden="true"></span></summary>
+            <p>Os horários de entrada e saída são combinados no momento da reserva. Se precisar de um horário diferente, é só pedir que verificamos a disponibilidade.</p>
+          </details>
+          <details class="faq-item">
+            <summary>Quantas pessoas o chalé acomoda?<span class="faq-mais" aria-hidden="true"></span></summary>
+            <p>A suíte tem uma cama de casal e foi pensada para casais. Para outras configurações, fale com a gente pelo WhatsApp.</p>
+          </details>
+          <details class="faq-item">
+            <summary>O chalé tem cozinha?<span class="faq-mais" aria-hidden="true"></span></summary>
+            <p>Sim. Tem cooktop, pia, frigobar e armários, além de uma mesa para dois junto à janela.</p>
+          </details>
+      </div>
+      <div>
+          <details class="faq-item">
+            <summary>Tem ar-condicionado e TV?<span class="faq-mais" aria-hidden="true"></span></summary>
+            <p>Sim, o quarto tem ar-condicionado e TV.</p>
+          </details>
+          <details class="faq-item">
+            <summary>A prainha pode ser usada pelos hóspedes?<span class="faq-mais" aria-hidden="true"></span></summary>
+            <p>Sim. A prainha com areia, palmeiras e espreguiçadeiras fica na beira da lagoa, junto ao chalé.</p>
+          </details>
+          <details class="faq-item">
+            <summary>Aceitam animais de estimação?<span class="faq-mais" aria-hidden="true"></span></summary>
+            <p>Consulte pelo WhatsApp antes de reservar, para combinarmos tudo com antecedência.</p>
+          </details>
+          <details class="faq-item">
+            <summary>Quais formas de pagamento são aceitas?<span class="faq-mais" aria-hidden="true"></span></summary>
+            <p>As formas de pagamento e o valor do sinal são informados no momento da reserva.</p>
+          </details>
+          <details class="faq-item">
+            <summary>Tem internet Wi-Fi?<span class="faq-mais" aria-hidden="true"></span></summary>
+            <p>Confirme pelo WhatsApp. Muita gente vem justamente para desconectar, mas sabemos que às vezes é preciso ficar conectado.</p>
+          </details>
+      </div>
+    </div>
+    <p class="faq-rodape">Ainda tem dúvidas? <a href="https://wa.me/5561996235993?text=Ol%C3%A1!%20Vi%20o%20site%20do%20Chal%C3%A9%20da%20Lagoa%20e%20tenho%20uma%20d%C3%BAvida." target="_blank" rel="noopener">Fale conosco no WhatsApp</a></p>
+  </section>
+
+</main>
+
+<footer class="rodape">
+  <div class="rodape-grade">
+    <div class="rodape-marca">
+      <img src="assets/logo.png" alt="Chalé da Lagoa" class="rodape-logo">
+      <p class="rodape-frase">“Seu lugar de refúgio e descanso, à beira da maior lagoa natural de Goiás.”</p>
+      <div class="rodape-sociais">
+        <a href="https://www.instagram.com/chaledalagoa.planaltinago/" target="_blank" rel="noopener" aria-label="Instagram do Chalé da Lagoa"><svg aria-hidden="true"><use href="#i-insta"/></svg></a>
+        <a href="https://wa.me/5561996235993?text=Ol%C3%A1!%20Vi%20o%20site%20do%20Chal%C3%A9%20da%20Lagoa%20e%20gostaria%20de%20saber%20sobre%20disponibilidade." target="_blank" rel="noopener" aria-label="WhatsApp do Chalé da Lagoa"><svg aria-hidden="true"><use href="#i-whats"/></svg></a>
+      </div>
+    </div>
+
+    <div class="rodape-col">
+      <h4>Fale conosco</h4>
+      <ul class="rodape-contatos">
+        <li><svg aria-hidden="true"><use href="#i-whats"/></svg><span><small>WhatsApp / Telefone</small><a href="https://wa.me/5561996235993?text=Ol%C3%A1!%20Vi%20o%20site%20do%20Chal%C3%A9%20da%20Lagoa%20e%20gostaria%20de%20saber%20sobre%20disponibilidade." target="_blank" rel="noopener">(61) 99623-5993</a></span></li>
+        <li><svg aria-hidden="true"><use href="#i-pino"/></svg><span><small>Localização</small>Lagoa Formosa · Planaltina-GO<br>36 km de Formosa · 78 km de Brasília</span></li>
+        <li><svg aria-hidden="true"><use href="#i-insta"/></svg><span><small>Instagram</small><a href="https://www.instagram.com/chaledalagoa.planaltinago/" target="_blank" rel="noopener">@chaledalagoa.planaltinago</a></span></li>
+      </ul>
+    </div>
+
+    <div class="rodape-col">
+      <h4>Menu</h4>
+      <ul class="rodape-links">
+        <li><a href="#inicio">Página inicial</a></li>
+        <li><a href="#sobre">O chalé</a></li>
+        <li><a href="#fotos">Acomodação</a></li>
+        <li><a href="#localizacao">Localização</a></li>
+        <li><a href="#duvidas">Dúvidas frequentes</a></li>
+        <li><a href="#contato" class="rodape-destaque">Consultar datas</a></li>
+      </ul>
+    </div>
+
+    <div class="rodape-col">
+      <h4>Comodidades</h4>
+      <ul class="rodape-comodidades">
+        <li>Hidromassagem</li>
+        <li>Ar-condicionado e TV</li>
+        <li>Cozinha equipada</li>
+        <li>Prainha com espreguiçadeiras</li>
+        <li>Jardim à beira da lagoa</li>
+      </ul>
+    </div>
+  </div>
+
+  <div class="rodape-base">
+    <span>© <span data-ano></span> Chalé da Lagoa. Todos os direitos reservados.</span>
+    <span>Lagoa Formosa · Planaltina de Goiás</span>
+  </div>
+</footer>
+
+<a class="whats" target="_blank" rel="noopener" aria-label="Conversar no WhatsApp">
+  <svg viewBox="0 0 32 32" aria-hidden="true"><path fill="currentColor" d="M16 3C9 3 3.3 8.6 3.3 15.6c0 2.4.7 4.7 1.9 6.7L3 29l6.9-2.1c1.9 1 4 1.6 6.1 1.6 7 0 12.7-5.6 12.7-12.6S23 3 16 3Zm0 23.1c-1.9 0-3.8-.5-5.4-1.5l-.4-.2-4.1 1.2 1.3-4-.3-.4a10.4 10.4 0 0 1-1.6-5.6C5.5 9.8 10.2 5.2 16 5.2s10.5 4.6 10.5 10.4S21.8 26.1 16 26.1Zm5.8-7.8c-.3-.2-1.9-.9-2.2-1-.3-.1-.5-.2-.7.2-.2.3-.8 1-1 1.2-.2.2-.4.2-.7.1-.3-.2-1.3-.5-2.5-1.6-.9-.8-1.6-1.8-1.7-2.1-.2-.3 0-.5.1-.6l.5-.6.3-.5c.1-.2 0-.4 0-.6l-1-2.4c-.3-.6-.5-.5-.7-.5h-.6c-.2 0-.6.1-.9.4-.3.3-1.2 1.1-1.2 2.8s1.2 3.2 1.4 3.4c.2.2 2.4 3.6 5.7 5 .8.4 1.4.6 1.9.7.8.3 1.6.2 2.2.1.7-.1 1.9-.8 2.2-1.5.3-.7.3-1.4.2-1.5-.1-.2-.3-.3-.6-.4Z"/></svg>
+</a>
+
+<script src="config.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
