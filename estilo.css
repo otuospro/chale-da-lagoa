@@ -626,3 +626,16 @@ h3 { font-weight: 600; }
 @media (max-width: 560px) { .rodape-grade { grid-template-columns: 1fr; } .rodape { padding-top: 72px; } }
 .rodape::before { background: linear-gradient(180deg, #ebe5cf 0%, #e3dcc2 100%); filter: drop-shadow(0 -8px 14px rgb(38 43 23 / .14)); }
 .rodape-logo { box-shadow: 0 0 0 6px #ebe5cf, 0 0 0 7px rgb(76 89 45 / .3), 0 14px 24px -12px rgb(38 43 23 / .45); }
+
+/* ── Celular: a foto vai para o alto da seção e o texto fica no fundo creme ─ */
+@media (max-width: 860px) {
+  #sobre, #reservar { padding-top: 0; }
+  #sobre .arte, #reservar .arte {
+    position: relative; inset: auto; z-index: 0;
+    width: calc(100% + 2 * var(--gutter)); height: 300px; max-width: none;
+    margin: 0 calc(-1 * var(--gutter)) -16px; opacity: 1; transform: none !important;
+    -webkit-mask-image: linear-gradient(to bottom, transparent 0, #000 14%, #000 62%, transparent 100%);
+            mask-image: linear-gradient(to bottom, transparent 0, #000 14%, #000 62%, transparent 100%);
+  }
+  #sobre .painel, #reservar .painel { position: relative; z-index: 1; }
+}
