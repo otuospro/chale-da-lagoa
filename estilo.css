@@ -644,3 +644,15 @@ h3 { font-weight: 600; }
 
 /* ── Abertura: sem a mancha escura atrás das frases (celular e computador) ── */
 .momento .painel::before { content: none; }
+
+/* ── Computador: véu creme atrás do texto das seções 02 e 05 ───────────── */
+@media (min-width: 861px) {
+  #estrutura::after, #contato::after {
+    content: ""; position: absolute; inset: 0; z-index: -1; pointer-events: none;
+    background: radial-gradient(ellipse 62% 58% at 50% 50%, rgb(244 239 231 / .86), rgb(244 239 231 / .62) 62%, rgb(244 239 231 / 0) 100%);
+  }
+  #estrutura .painel, #contato .painel { text-shadow: none; }
+  #estrutura h2, #contato h2, #estrutura h3 { color: var(--texto); }
+  #estrutura .cartao p, #contato .painel > p { color: #3a362f; font-weight: 500; }
+  #contato label { font-weight: 600; color: var(--texto); }
+}
